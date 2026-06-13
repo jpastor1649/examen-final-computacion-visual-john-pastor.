@@ -50,7 +50,9 @@ ejercicio_2_escena_3d_interactiva/
 ├── index.html
 ├── package.json
 ├── vite.config.js
-├── media/               # capturas y demo (grabar al ejecutar)
+├── media/
+│   ├── captura_1.png    # captura estática de la escena
+│   └── demo.gif         # animación de la escena interactiva
 └── README.md
 ```
 
@@ -85,14 +87,22 @@ El parpadeo combina dos sinusoides de frecuencia prima (7.3 Hz y 13.7 Hz) desfas
 ### Órbita de bailarines
 `position.x = cos(t × ω + fase) × R` y `position.z = sin(t × ω + fase) × R`. El desfase `π` entre los dos hace que siempre estén diametralmente opuestos. `rotation.y = -(angulo) + π/2` los mantiene mirando hacia el centro.
 
-## Resultados esperados
+## Resultados obtenidos
 
-Al ejecutar `npm run dev` se abre en el navegador una escena interactiva con:
+### Demo animado
+
+![Demo de la escena barroca](media/demo.gif)
+
+### Captura estática
+
+![Captura de la escena](media/captura_1.png)
+
+La escena muestra:
 - Salón barroco con 6 columnas de mármol, suelo de mármol y techo dorado.
 - 3 candelabros colgantes con velas parpadeantes y pointLights cálidas.
 - 2 cortinas de terciopelo rojo con animación sutil.
 - 2 bailarines (vestidos carmesí y azul noche) orbitando y bailando.
-- Panel de controles en la parte inferior.
+- Panel de controles en la parte inferior (botón velas + slider velocidad).
 
 ## Dificultades y resoluciones
 
@@ -110,4 +120,4 @@ El código fue asistido por Claude Code (Anthropic). La estructura de componente
 - Se verificó que el botón de velas apaga/enciende los `pointLight`s y las llamas emisivas.
 - Se verificó que el slider modifica la velocidad de la órbita y el movimiento corporal.
 - Se probó `OrbitControls` (rotar, zoom, pan).
-- Las evidencias (`media/demo.gif`, `media/captura_*.png`) se generan grabando la pantalla durante la ejecución.
+- Las evidencias (`media/demo.gif`, `media/captura_1.png`) fueron grabadas y verificadas durante la ejecución en el navegador.

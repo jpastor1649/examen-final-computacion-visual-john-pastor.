@@ -85,16 +85,15 @@ Para build de producción: `npm run build` → `npm run preview`.
     ├── index.html
     ├── package.json
     ├── vite.config.js
-    ├── media/                   # capturas + demo.gif/mp4 (grabar al ejecutar)
+    ├── media/
+    │   ├── captura_1.png        # captura estática de la escena
+    │   └── demo.gif             # animación de la escena interactiva
     └── README.md
 ```
 
 ---
 
 ## Evidencias
-
-> **Nota:** las evidencias visuales (demo.gif, capturas) se generan ejecutando cada ejercicio
-> y grabando la pantalla. Las instrucciones están en el README de cada ejercicio.
 
 ### Ejercicio 1 — Resultados del pipeline (imagen sintética)
 
@@ -109,9 +108,11 @@ Los PNG están versionados en `ejercicio_1_procesamiento_visual/resultados/`:
 | Bordes Canny | `bordes.png` |
 | Segmentación Otsu + contornos | `deteccion_o_segmentacion.png` |
 
-### Ejercicio 2 — Escena 3D
+### Ejercicio 2 — Escena 3D Barroca
 
-Agregar capturas y demo en `ejercicio_2_escena_3d_interactiva/media/` tras ejecutar la escena.
+![Demo de la escena barroca](./ejercicio_2_escena_3d_interactiva/media/demo.gif)
+
+![Captura estática](./ejercicio_2_escena_3d_interactiva/media/captura_1.png)
 
 ---
 
