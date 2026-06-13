@@ -1,7 +1,7 @@
 # Examen Final — Computación Visual 2026-I
 
 **Universidad Nacional de Colombia**  
-**Estudiante:** jpastor1649 · jpastor@unal.edu.co  
+**Estudiante:** John Alejandro Pastor Sandoval  
 **Fecha de entrega:** junio 2026
 
 ---
