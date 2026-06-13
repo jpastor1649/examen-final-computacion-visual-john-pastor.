@@ -1,0 +1,29 @@
+# Claude / herramientas de IA — no versionar
+.claude/
+CLAUDE.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+.eggs/
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PDF del enunciado (no forma parte de la entrega)
+*.pdf
